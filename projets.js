@@ -142,10 +142,10 @@ const PROJETS = [
     annee: "2025",
     type: "Court-métrage expérimental",
     commanditaire: "Projet personnel",
-    equipe: "En duo : moi au cadre et au montage, une amie à l'écran",
+    equipe: "En duo : moi au cadre et au montage, Lucrèce Barthas-Restain à l'écran",
     outils: ["Premiere Pro", "After Effects", "TouchDesigner"],
     resume: "Un projet audiovisuel expérimental sur la fragmentation de l'identité.",
-    description: ["Un court-métrage expérimental, à la fois sonore et graphique, autour des complexités psychologiques et de la fragmentation de l'identité.", "Réalisé en duo : je me suis occupée du cadre et du montage, une amie joue à l'écran. Noir et blanc, cadrages penchés et glitchs créés dans TouchDesigner donnent forme à cet état intérieur."],
+    description: ["Un court-métrage expérimental, à la fois sonore et graphique, autour des complexités psychologiques et de la fragmentation de l'identité.", "Réalisé en duo : je me suis occupée du cadre et du montage, Lucrèce Barthas-Restain joue à l'écran. Noir et blanc, cadrages penchés et glitchs créés dans TouchDesigner donnent forme à cet état intérieur."],
     ratio: 1.778, // largeur ÷ hauteur de la vignette (se calcule tout seul si tu l'enlèves)
     couverture: "img/zig-zag.jpg",
     videos: [{ src: "video/zig-zag.mp4", poster: "img/zig-zag.jpg", format: "horizontal" }],
