@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — DN MADe numérique</title>
+<meta name="description" content="Portfolio — étudiante en DN MADe mention numérique">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="barre">
+  <a class="nom" href="#" id="nom-site"></a>
+  <nav aria-label="Navigation principale">
+    <a href="#" data-lien="accueil">Projets</a>
+    <a href="#a-propos" data-lien="a-propos">À propos</a>
+    <a href="#contact">Contact</a>
+    <a href="cv.pdf" class="pilule" target="_blank" rel="noopener">CV (PDF)</a>
+  </nav>
+</header>
+
+<!-- Les pages sont construites par app.js à partir de projets.js -->
+<main id="vue"></main>
+
+<footer class="pied" id="contact">
+  <div class="contenu pied-grille">
+    <div>
+      <p class="petit">Contact</p>
+      <a class="mail" id="mail-lien" href="#"></a><br>
+      <button class="copier pilule" id="copier" type="button">Copier l'adresse</button>
+    </div>
+    <div><p class="petit">Ailleurs</p><span id="liens"></span></div>
+  </div>
+  <div class="contenu pied-bas"><span id="signature"></span><span id="ecole"></span></div>
+</footer>
+
+<div class="visionneuse" id="visionneuse" role="dialog" aria-modal="true" aria-label="Image en grand">
+  <button class="fermer" type="button">Fermer ✕</button>
+  <button class="prec" type="button" aria-label="Image précédente">←</button>
+  <img alt="">
+  <button class="suiv" type="button" aria-label="Image suivante">→</button>
+  <p></p>
+</div>
+
+<script src="projets.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
