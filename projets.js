@@ -164,7 +164,7 @@ const PROJETS = [
     description: ["La Critical Mass est une balade à vélo collective qui a lieu dans de nombreuses villes. Une amie l'a filmée à Genève, le 30 octobre 2026, pour son travail de maturité (4e année) : elle a interviewé les participants sur leurs revendications et sur ce qui les pousse à venir.", "J'ai réalisé seule le montage et la post-production : choix et ordre des interviews, rythme et sous-titres, pour un film d'environ 5 minutes 30."],
     ratio: 1.778, // largeur ÷ hauteur de la vignette (se calcule tout seul si tu l'enlèves)
     couverture: "img/critical-mass.jpg",
-    videos: [{ src: "video/critical-mass.mp4", poster: "img/critical-mass.jpg", format: "horizontal" }],
+    videos: [{ src: "video/critical-mass.mp4", poster: "img/critical-mass-poster.jpg", format: "horizontal" }],
     galeries: [],
   },
   {
