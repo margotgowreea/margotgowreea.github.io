@@ -112,6 +112,26 @@ const PROJETS = [
     ],
   },
   {
+    id: "estiennales",
+    titre: "Estiennales",
+    categorie: "communication",
+    annee: "2026",
+    type: "Affiche d'événement",
+    commanditaire: "École Estienne",
+    equipe: "Projet individuel",
+    resume: "Ma proposition d'affiche pour la 18e édition des Estiennales, sur le thème « Derrière ».",
+    description: ["Les Estiennales, ce sont deux jours de conférences organisés par l'École Estienne. Pour la 18e édition, les 8 et 9 décembre 2026, le thème était « Derrière ».", "Je suis partie d'une expression de Rabelais, dans Gargantua : « rompre l'os et sucer la substantifique moelle », autrement dit aller au-delà des apparences pour trouver ce qui compte vraiment. D'où l'idée d'un squelette vu de dos.", "Le mot DERRIÈRE est inscrit dans les vertèbres. On ne le lit pas tout de suite : il apparaît petit à petit, comme ce qui se cache derrière les apparences. J'ai gardé le rouge pour son impact, et un rendu brut, presque gravé dans un mur, qui donne au squelette un aspect organique."],
+    ratio: 0.707, // largeur ÷ hauteur de la vignette (se calcule tout seul si tu l'enlèves)
+    couverture: "img/estiennales-affiche.jpg",
+    videos: [],
+    galeries: [
+      { titre: "L'affiche", disposition: "serie", parRangee: 2, images: [
+        { src: "img/estiennales-affiche.jpg", legende: "Affiche finale, format A2" },
+        { src: "img/estiennales-detail.jpg", legende: "Détail : le mot DERRIÈRE dans les vertèbres" },
+      ]},
+    ],
+  },
+  {
     id: "fiction",
     titre: "Fiction",
     categorie: "illustration",
