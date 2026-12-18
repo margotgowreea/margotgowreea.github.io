@@ -27,6 +27,7 @@ const CATEGORIES = [
   { id: "courts-metrages",  nom: "Courts-métrages",  intro: "Films et récits en mouvement." },
   { id: "illustration",     nom: "Illustration",     intro: "Affiches illustrées et bande dessinée.",
     sousCategories: ["Affiches", "Bande dessinée"] },
+  { id: "photographie",     nom: "Photographie",     intro: "Séries photographiques." },
   { id: "3d",               nom: "3D",               intro: "Modélisation et animation 3D." },
   { id: "experimentations", nom: "Expérimentations", intro: "Recherches graphiques et génératives : TouchDesigner, traitement d'image, vidéo." },
 ];
@@ -304,6 +305,28 @@ const PROJETS = [
     couverture: "img/jungle.jpg",
     videos: [{ src: "video/jungle.mp4", poster: "img/jungle.jpg", format: "horizontal" }],
     galeries: [],
+  },
+  {
+    id: "friches",
+    titre: "Friches",
+    categorie: "photographie",
+    type: "Photographie — série",
+    commanditaire: "Projet personnel",
+    resume: "Une série de photos prises dans des friches à Montigny-le-Bretonneux.",
+    description: ["Des lieux laissés à l'abandon à Montigny-le-Bretonneux : une clôture, une pièce ouverte, des objets oubliés, la végétation qui reprend sa place, et un chien derrière un grillage.", "J'ai retravaillé les images dans des tons bruns, avec du grain et des bords usés, comme de vieux tirages retrouvés."],
+    vignette: "img/friches-5.jpg", // image de la case sur l'accueil
+    ratio: 1.5, // largeur ÷ hauteur de la vignette (se calcule tout seul si tu l'enlèves)
+    couverture: "img/friches-1.jpg",
+    videos: [],
+    galeries: [
+      { titre: "La série", disposition: "serie", images: [
+        { src: "img/friches-1.jpg", legende: "Attention au chien" },
+        { src: "img/friches-2.jpg", legende: "La baignoire" },
+        { src: "img/friches-3.jpg", legende: "Le jouet" },
+        { src: "img/friches-4.jpg", legende: "Les fauteuils" },
+        { src: "img/friches-5.jpg", legende: "Le chien" },
+      ]},
+    ],
   },
   {
     id: "trek-footage",
