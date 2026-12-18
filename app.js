@@ -156,7 +156,7 @@
     const fig = (im, k) => `
       <figure style="--ar:1.4">
         <button type="button" data-zoom="${debut + k}"><img src="${e(im.src)}" alt="${e(im.legende)}" loading="lazy"></button>
-        <figcaption><b>${String(k + 1).padStart(2, "0")}</b> ${e(im.legende)}</figcaption>
+        ${im.legende ? `<figcaption><b>${String(k + 1).padStart(2, "0")}</b> ${e(im.legende)}</figcaption>` : ""}
       </figure>`;
     if (g.disposition === "serie") {
       const rangs = [];
@@ -263,7 +263,7 @@
   const visImg = vis.querySelector("img"), visTxt = vis.querySelector("p");
   let pos = 0, retour = null;
   vue.addEventListener("click", ev => { const b = ev.target.closest("[data-zoom]"); if (b) ouvrir(+b.dataset.zoom, b); });
-  const montrer = () => { const im = zoomListe[pos]; visImg.src = im.src; visImg.alt = im.legende; visTxt.textContent = `${pos + 1} / ${zoomListe.length} — ${im.legende}`; };
+  const montrer = () => { const im = zoomListe[pos]; visImg.src = im.src; visImg.alt = im.legende; visTxt.textContent = `${pos + 1} / ${zoomListe.length}${im.legende ? " — " + im.legende : ""}`; };
   function ouvrir(k, b) { pos = k; retour = b; montrer(); vis.classList.add("ouverte"); vis.querySelector(".fermer").focus(); }
   function fermer() { vis.classList.remove("ouverte"); retour?.focus?.(); }
   const bouger = d => { pos = (pos + d + zoomListe.length) % zoomListe.length; montrer(); };

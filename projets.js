@@ -321,10 +321,32 @@ const PROJETS = [
     galeries: [
       { titre: "La série", disposition: "serie", images: [
         { src: "img/friches-1.jpg", legende: "Attention au chien" },
-        { src: "img/friches-2.jpg", legende: "La baignoire" },
-        { src: "img/friches-3.jpg", legende: "Le jouet" },
-        { src: "img/friches-4.jpg", legende: "Les fauteuils" },
+        { src: "img/friches-2.jpg", legende: "" },
+        { src: "img/friches-3.jpg", legende: "" },
+        { src: "img/friches-4.jpg", legende: "" },
         { src: "img/friches-5.jpg", legende: "Le chien" },
+      ]},
+    ],
+  },
+  {
+    id: "gueules",
+    titre: "Gueules",
+    categorie: "photographie",
+    type: "Photographie — série",
+    commanditaire: "Projet personnel",
+    resume: "Une série de photos prises dans les quartiers de Beau-Bassin, à l'île Maurice.",
+    description: ["Des gens croisés dans les rues de Beau-Bassin, à l'île Maurice : devant chez eux, assis contre un mur, debout sur un camion. Des visages et des attitudes plutôt que des poses.", "La série commence en plein soleil, dans une ruelle, et se termine avec un groupe sur un camion."],
+    vignette: "img/gueules-3.jpg", // image de la case sur l'accueil
+    ratio: 1.333, // largeur ÷ hauteur de la vignette (se calcule tout seul si tu l'enlèves)
+    couverture: "img/gueules-3.jpg",
+    videos: [],
+    galeries: [
+      { titre: "La série", disposition: "serie", parRangee: 2, images: [
+        { src: "img/gueules-1.jpg", legende: "" },
+        { src: "img/gueules-2.jpg", legende: "" },
+        { src: "img/gueules-3.jpg", legende: "" },
+        { src: "img/gueules-4.jpg", legende: "" },
+        { src: "img/gueules-5.jpg", legende: "" },
       ]},
     ],
   },
