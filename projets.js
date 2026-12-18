@@ -127,7 +127,7 @@ const PROJETS = [
     galeries: [
       { titre: "L'affiche", disposition: "serie", parRangee: 2, images: [
         { src: "img/estiennales-affiche.jpg", legende: "Affiche finale, format A2" },
-        { src: "img/estiennales-detail.jpg", legende: "Détail : le mot DERRIÈRE dans les vertèbres" },
+        { src: "img/estiennales-detail.jpg", legende: "Détail : le mot DERRIÈRE, à lire de bas en haut" },
       ]},
     ],
   },
