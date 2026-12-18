@@ -335,7 +335,7 @@ const PROJETS = [
     type: "Photographie — série",
     commanditaire: "Projet personnel",
     resume: "Une série de photos prises dans les quartiers de Beau-Bassin, à l'île Maurice.",
-    description: ["Des gens croisés dans les rues de Beau-Bassin, à l'île Maurice : devant chez eux, assis contre un mur, debout sur un camion. Des visages et des attitudes plutôt que des poses.", "La série commence en plein soleil, dans une ruelle, et se termine avec un groupe sur un camion."],
+    description: ["Des gens croisés, dans les rues de Beau-Bassin, à l'île Maurice. Des visages et des attitudes plutôt que des poses."],
     vignette: "img/gueules-3.jpg", // image de la case sur l'accueil
     ratio: 1.333, // largeur ÷ hauteur de la vignette (se calcule tout seul si tu l'enlèves)
     couverture: "img/gueules-3.jpg",
